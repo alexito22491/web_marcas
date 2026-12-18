@@ -18,7 +18,7 @@ body {
 }
 .menu {
     
-    flex: 1; /* el menú ocupa todo el espacio que deja el logo */
+    flex: 1; 
     display: flex;
     padding: 0;
     gap: 0;
