@@ -1,0 +1,49 @@
+body {
+    margin: 0;
+}
+.menu {
+    display: flex;
+    padding: 0;
+    gap: 0;
+}
+
+.menu a {
+    flex: 1;
+    text-align: center;
+    padding: 15px;
+    color: black;
+    background-color: rgb(193, 193, 255);
+    text-decoration: none;
+    border-right: 1px solid white; 
+}
+
+
+
+.principal {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url("celta.jpeg");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    color: white;
+    padding: 40px;
+}
+
+h1 {
+    font-size: 80px;
+    line-height: 1;
+    margin: 20px 0;
+}
+
+h1 span {
+    display: block;
+}
+
+.blanco {
+    color: white;
+}
+
+.celeste {
+    color: #6cbbe8;
+}
