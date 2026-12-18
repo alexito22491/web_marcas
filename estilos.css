@@ -130,7 +130,7 @@ h1 span {
     align-items: center;
     gap: 20px;
     font-size: 24px;
-    font-weight: bold;
+
 }
 
 .resultado img {
@@ -146,4 +146,77 @@ h1 span {
 
 .jornada {
     margin: 8px
+}
+
+.menu a:hover {
+    font-weight: bold;
+}
+
+.Novas {
+    background-color: #f4f8fb;
+    padding: 50px 40px;
+}
+
+.Novas-cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 25px;
+}
+
+.Novas-cabecera h2 {
+    margin: 0;
+    font-family: "Anton", Impact, sans-serif;
+    font-weight: 400;
+    font-size: 40px;
+    color: #0f2238;
+}
+
+.Novas-enlace {
+    color: #0f2238;
+    font-weight: bold;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.tarjeta {
+    background-color: white;
+    border: 1px solid #dde5ec;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.tarjeta-foto {
+    position: relative;
+}
+
+.tarjeta-foto img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+
+.tarjeta-texto {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+
+.tarjeta-texto a {
+    margin-top: auto; 
+    color: #0f2238;
+    font-weight: bold;
+    font-size: 14px;
+    text-decoration: none;
 }
