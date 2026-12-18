@@ -1,31 +1,56 @@
+header {
+    display: flex;
+    align-items: center;
+    background-color: #0f2238;
+}
+
+.logo {
+    padding: 0 20px;
+}
+
+.logo img {
+    height: 45px;
+    display: block;
+}
+
 body {
     margin: 0;
 }
 .menu {
+    
+    flex: 1; /* el menú ocupa todo el espacio que deja el logo */
     display: flex;
     padding: 0;
     gap: 0;
 }
 
+.menu a img {
+    position: absolute;
+    left: 10px;
+    height: 30px;
+}
 .menu a {
+    position: relative;
     flex: 1;
     text-align: center;
     padding: 15px;
     color: black;
     background-color: rgb(193, 193, 255);
-    text-decoration: none;
+    text-decoration:none;
     border-right: 1px solid white; 
+        display: flex;              /* nuevo */
+    align-items: center;        /* nuevo */
+    justify-content: center;    /* nuevo */
+    gap: 10px;                  /* nuevo */
 }
 
 
 
 .principal {
-    background-image:
-        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
-        url("celta.jpeg");
+    background-image:url("imagenes/celta.jpeg");
     background-size: cover;
     background-position: center;
-    min-height: 100vh;
+    height: 100vh;
     color: white;
     padding: 40px;
 }
@@ -46,4 +71,79 @@ h1 span {
 
 .celeste {
     color: #6cbbe8;
+}
+.botones {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.boton1,
+.boton2 {
+    padding: 14px 28px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    border: 2px solid #6cbbe8;
+}
+
+.boton1 {
+    background-color: transparent;
+        color:white;
+}
+
+.boton2 {
+    background-color: transparent;
+    color: white;
+}
+
+
+
+.boton2:hover {
+    background-color: #6cbbe8;
+    color: #0a1f33;
+}
+
+.boton1:hover {
+    background-color: #6cbbe8;
+    color: #0a1f33;
+}
+
+
+
+.destacado {
+    background-color: #0f2238;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.destacado h4 {
+    margin:10px;
+    color: #6cbbe8;
+    letter-spacing: 1px;
+}
+
+.resultado {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.resultado img {
+    height: 50px;
+}
+
+.marcador {
+    color: #6cbbe8;
+    font-family: "Anton", Impact, sans-serif;
+    font-size: 36px;
+    margin: 15px;
+}
+
+.jornada {
+    margin: 8px
 }
